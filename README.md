@@ -66,8 +66,8 @@ Logic.ipynb            # conversation engine, red flags, OCR + extraction, summa
 
 ## Setup
 ```bash
-git clone https://github.com/Shifa4532/[repo-name].git
-cd [repo-name]
+git clone https://github.com/Shifa4532/patient_case_taking_software.git
+cd patient_case_taking_software
 pip install groq python-dotenv easyocr pillow sounddevice scipy jupyter
 ```
 Create a `.env` file in the project folder with your own key (never commit this file):
